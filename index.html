@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b10">
+<title>MOKH MAS | Trading Chart</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:12px;
+ background:#090b10;color:#fff;
+ font-family:Tahoma,Arial,sans-serif
+}
+header{
+ display:flex;align-items:center;
+ justify-content:space-between;
+ padding:15px;background:#151922;
+ border:1px solid #554323;
+ border-radius:14px;margin-bottom:15px
+}
+.logo{color:#d8ad55;font-size:23px;font-weight:bold}
+.sub{color:#9aa3b2;font-size:11px;margin-top:5px}
+.status{color:#62ce91;font-size:11px}
+.card{
+ background:#11151d;border:1px solid #554323;
+ border-radius:14px;padding:10px
+}
+.symbol{color:#d8ad55;font-weight:bold;padding:10px}
+.chart{
+ height:75vh;min-height:500px;width:100%
+}
+footer{
+ color:#8992a0;text-align:center;
+ font-size:11px;padding:15px;line-height:2
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div>
+  <div class="logo">MOKH MAS</div>
+  <div class="sub">LIVE TRADING PLATFORM</div>
+ </div>
+ <div class="status">● ONLINE</div>
+</header>
+
+<div class="card">
+ <div class="symbol">XAUUSD · GOLD</div>
+
+ <div class="tradingview-widget-container chart">
+  <div class="tradingview-widget-container__widget"></div>
+  <script type="text/javascript"
+  src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js"
+  async>
+  {
+   "autosize":true,
+   "symbol":"OANDA:XAUUSD",
+   "interval":"5",
+   "timezone":"Etc/UTC",
+   "theme":"dark",
+   "style":"1",
+   "locale":"en",
+   "allow_symbol_change":true,
+   "hide_side_toolbar":false,
+   "hide_top_toolbar":false,
+   "withdateranges":true,
+   "details":false,
+   "calendar":false,
+   "support_host":"https://www.tradingview.com"
+  }
+  </script>
+ </div>
+</div>
+
+<footer>
+ MOKH MAS © 2026
+<br>
+Powered by TradingView
+<br>
+نمودار آنلاین بازار طلا
+</footer>
+
+</body>
+</html>
